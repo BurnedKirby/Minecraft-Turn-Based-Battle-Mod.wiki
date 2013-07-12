@@ -3,6 +3,9 @@ To use, install Forge then place the contents of the zip in your minecraft.jar (
 _(To install Forge, get the correct version of forge universal, then unzip its contents into your minecraft.jar, and remove the META-INF folder. You can find the download page for Minecraft Forge at the wiki in Minecraft Forge's GitHub.)_
 
 **Minecraft Version 1.5.2, Minecraft Forge version 1.5.2-7.8.1.738**
+[TurnBasedMinecraft PreRelease v0.1.2](https://www.dropbox.com/s/uyguq5iabir0cel/TBMPreRelease-v0.1.2.zip)
+
+**Minecraft Version 1.5.2, Minecraft Forge version 1.5.2-7.8.1.738**
 [TurnBasedMinecraft PreRelease v0.1.1](https://www.dropbox.com/s/jicc7dou1k49bny/TBMPreRelease-v0.1.1.zip)
 
 **Minecraft Version 1.5.2, Minecraft Forge version 1.5.2-7.8.1.738**
