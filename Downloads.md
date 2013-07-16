@@ -4,9 +4,12 @@ _(To install forge, get the correct version of the forge installer for this mod 
 
 
 **Minecraft Version 1.6.2, Minecraft Forge version 1.6.2-9.10.0.789**
-[TurnBasedMinecraft PreRelease v0.2.1](https://www.dropbox.com/s/b2e93ahvpy2a9x2/TBMPreRelease-v0.2.1.zip)
+[TurnBasedMinecraft PreRelease v0.2.2](https://www.dropbox.com/s/53d3210cuhp88oj/TBMPreRelease-v0.2.2.zip)
 
 ====================== Older Releases ==============================
+
+**Minecraft Version 1.6.2, Minecraft Forge version 1.6.2-9.10.0.789**
+[TurnBasedMinecraft PreRelease v0.2.1](https://www.dropbox.com/s/b2e93ahvpy2a9x2/TBMPreRelease-v0.2.1.zip)
 
 **Minecraft Version 1.6.2, Minecraft Forge version 1.6.2-9.10.0.789**
 [TurnBasedMinecraft PreRelease v0.2.0](https://www.dropbox.com/s/5yz4cqlcmjl7fgh/TBMPreRelease-v0.2.0.zip)
