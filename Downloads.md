@@ -3,10 +3,14 @@ To use, place the zip in the mods folder in your .minecraft directory after inst
 _(To install forge, get the correct version of the forge installer for this mod and run it. You can find it on the Downloads page which can be found on the wiki for Minecraft Forge's github page.)_
 
 
+
 **Minecraft Version 1.6.2, Minecraft Forge version 1.6.2-9.10.0.789**
-[TurnBasedMinecraft PreRelease v0.2.4](https://www.dropbox.com/s/lxap5qv6fb9sigw/TBMPreRelease-v0.2.4.zip)
+[TurnBasedMinecraft PreRelease v0.2.5](https://www.dropbox.com/s/9vl1psgyhwk3pgf/TBMPreRelease-v0.2.5.zip)
 
 ====================== Older Releases ==============================
+
+**Minecraft Version 1.6.2, Minecraft Forge version 1.6.2-9.10.0.789**
+[TurnBasedMinecraft PreRelease v0.2.4](https://www.dropbox.com/s/lxap5qv6fb9sigw/TBMPreRelease-v0.2.4.zip)
 
 **Minecraft Version 1.6.2, Minecraft Forge version 1.6.2-9.10.0.789**
 [TurnBasedMinecraft PreRelease v0.2.3](https://www.dropbox.com/s/feev2xsalm4mcoz/TBMPreRelease-v0.2.3.zip)
