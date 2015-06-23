@@ -19,3 +19,6 @@ _(To install forge, get the correct version of the forge installer for this mod 
 
 **Minecraft Version 1.7.10, Minecraft Forge version 1.7.10-10.13.0.1180**
 [TurnBasedMinecraft PreRelease v0.3.2](https://www.dropbox.com/s/j1bdioxj59uvrua/TBMPreRelease-v0.3.2-Fv10.13.0.1180.jar)
+
+**Minecraft Version 1.8, Minecraft Forge version 1.8-11.14.3.1450**
+[TurnBasedMinecraft PreRelease v0.3.4](https://www.dropbox.com/s/0bp47hkrls59xsc/TBMPreRelease-v0.3.4-Fv1.8-11.14.3.1450.jar)
