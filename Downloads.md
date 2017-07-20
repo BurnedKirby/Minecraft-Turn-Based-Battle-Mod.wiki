@@ -35,8 +35,14 @@ _(To install forge, get the correct version of the forge installer for this mod 
 ~~**Minecraft Version 1.7.10, Minecraft Forge Version 1.7.10-10.13.4.1558**
 [TurnBasedMinecraft PreRelease v0.4.0_1.7.10_b](https://www.dropbox.com/s/hvmeaqfj8ukufso/TBMPreRelease-v0.4.0_1.7.10_b-Forge1.7.10-10.13.4.1558.jar?dl=0)~~
 
+~~**Minecraft Version 1.12, Minecraft Forge Version 1.12-14.21.1.2387**
+[TurnBasedMinecraft PreRelease v0.4.1](https://www.dropbox.com/s/k3621rbrsl2h19u/TBMPreRelease-v0.4.1_Forge1.12-14.21.1.2387.jar?dl=0)~~
+
+~~**Minecraft Version 1.7.10, Minecraft Forge Version 1.7.10-10.13.4.1558**
+[TurnBasedMinecraft PreRelease v0.4.1_1.7.10_a](https://www.dropbox.com/s/lxtefnkrjmhtpo4/TBMPreRelease-v0.4.1_1.7.10_a-Forge1.7.10-10.13.4.1558.jar?dl=0)~~
+
 **Minecraft Version 1.12, Minecraft Forge Version 1.12-14.21.1.2387**
-[TurnBasedMinecraft PreRelease v0.4.1](https://www.dropbox.com/s/k3621rbrsl2h19u/TBMPreRelease-v0.4.1_Forge1.12-14.21.1.2387.jar?dl=0)
+[TurnBasedMinecraft PreRelease v0.4.2](https://www.dropbox.com/s/e4xtq3y64jgw4hp/TBMPreRelease-v0.4.2-Forge1.12-14.21.1.2387.jar?dl=0)
 
 **Minecraft Version 1.7.10, Minecraft Forge Version 1.7.10-10.13.4.1558**
-[TurnBasedMinecraft PreRelease v0.4.1_1.7.10_a](https://www.dropbox.com/s/lxtefnkrjmhtpo4/TBMPreRelease-v0.4.1_1.7.10_a-Forge1.7.10-10.13.4.1558.jar?dl=0)
+[TurnBasedMinecraft PreRelease v0.4.2_1.7.10_a](https://www.dropbox.com/s/388ion11nkkns2i/TBMPreRelease-v0.4.2_1.7.10_a-Forge1.7.10-10.13.4.1558.jar?dl=0)
